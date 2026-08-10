@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+ <!-- Indica que el documento utiliza HTML5 -->
+
+<html lang="es">
+ <!-- Inicio del documento HTML en español -->
+
+<head>
+    <!-- Contiene metadatos y configuraciones de la página -->
+
+    <meta charset="UTF-8"> <!-- Permite usar caracteres especiales como ñ y tildes -->
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0"> <!-- Hace que la página sea responsive -->
+
+    <title>Rifa cumpleaños Benja</title> <!-- Texto que aparece en la pestaña del navegador -->
+
+    <link rel="stylesheet"
+          href="./ben10preentregacss.css"> <!-- Carga la hoja de estilos CSS -->
+
+    <script src="./ben10jspreentrega.js" defer></script> <!-- Carga el JavaScript después de que el HTML se procese -->
+
+</head> <!-- Fin de la cabecera -->
+
+<body>
+    <!-- Comienzo del contenido visible -->
+
+    <div id="principal">
+        <!-- Contenedor principal de toda la página -->
+
+        <div id="columnaizq">
+            <!-- Columna izquierda -->
+
+            <h1 id="titulo-rifa">
+                <!-- Título principal -->
+                Rifa cumpleaños Benja
+            </h1>
+
+        </div>
+
+        <div id="columna-centro">
+            <!-- Columna central -->
+
+            <div id="ruleta-container">
+                <!-- Contenedor de la ruleta -->
+
+                <span class="flecha"></span> <!-- Flecha indicadora del resultado -->
+
+                <div id="ruleta"></div> <!-- Ruleta creada dinámicamente con JavaScript -->
+                <div id="numeros-ruleta"> </div>
+
+                <button id="boton-girar">
+                    <!-- Botón para girar la ruleta -->
+                    GIRAR
+                </button>
+
+            </div>
+
+        </div>
+
+        <div id="columna-derecha">
+            <!-- Columna derecha -->
+            <h2 id="titulo-numeros">
+                <!-- Subtítulo -->
+                Números sorteados
+            </h2>
+
+            <div id="caja-numeros">
+                <!-- Caja donde se mostrarán los números sorteados -->
+
+                <ul id="lista-resultados"></ul> <!-- Lista de resultados generada por JavaScript -->
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</body> <!-- Fin del contenido visible -->
+
+</html> <!-- Fin del documento HTML -->

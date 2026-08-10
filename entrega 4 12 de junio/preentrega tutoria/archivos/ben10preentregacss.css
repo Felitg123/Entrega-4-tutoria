@@ -1,0 +1,242 @@
+﻿@font-face {
+    font-family: "Ben10";
+    src: url("./Assets/fonts/badaboom_bb/BADABB__.TTF") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("https://wallpaperaccess.com/full/983787.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: black;
+    font-family: "Ben10", sans-serif;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#principal {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    min-height: 100vh;
+}
+
+#titulo-rifa {
+    font-family: "Ben10", sans-serif;
+    font-size: 40px;
+    color: chartreuse;
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 0 black, 0 0 10px chartreuse, 0 0 25px green;
+}
+
+#titulo-numeros {
+    font-family: "Ben10", sans-serif;
+    font-size: 35px;
+    color: white;
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 0 black, 0 0 10px chartreuse, 0 0 25px green;
+    position: relative;
+    top: -260px;
+}
+#caja-numeros {
+    top:-260px;
+    position:relative;
+    width: 100%;
+    max-width: 250px;
+    height: 100px;
+    background: rgba(0,0,0,0.6);
+    border: 2px solid chartreuse;
+    overflow-y: auto;
+    padding: 10px;
+    font-family: "Ben10", sans-serif;
+}
+#columnaizq {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+#columna-centro {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#columna-derecha {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#caja-numeros {
+    width: 100%;
+    max-width: 250px;
+    height: 100px;
+    background: rgba(0,0,0,0.6);
+    border: 2px solid chartreuse;
+    overflow-y: auto;
+    padding: 10px;
+    font-family: "Ben10", sans-serif;
+}
+
+#lista-resultados {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#lista-resultados {
+    color: white;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: "Ben10", sans-serif;
+}
+.flecha {
+    position: absolute;
+    top: 43%;
+    left: -15px;
+    color: #f4a261;
+    z-index: 1000;
+    filter: drop-shadow(0 0 4px black);
+    transform: rotate(270deg);
+}
+.flecha::before{
+    content:'\1F817';
+    font-size: 50px;
+}
+
+#botones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+    #botones button {
+        padding: 12px;
+        cursor: pointer;
+        font-weight: bold;
+        font-family: "Ben10", sans-serif;
+    }
+
+#boton-girar {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+    font-family: "Ben10", sans-serif;
+    font-size: 40px;
+    color: forestgreen;
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 0 black, 0 0 10px chartreuse, 0 0 25px green;
+    background: transparent; 
+    border: none; 
+    outline: none; 
+    box-shadow: none;
+}
+
+    #boton-girar:hover {
+        transform: translate(-50%, -50%) scale(1.2);
+    }
+
+#ruleta {
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    border: 10px solid black;
+    transform-origin: center center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    flex-shrink: 0;
+}
+
+    #ruleta span {
+        position: absolute;
+        transform-origin: center center;
+        white-space: nowrap;
+        font-family: Arial;
+        font-weight: bold;
+        color: white;
+        z-index: 3;
+        text-shadow: 0px 1px 0px #ddd, 0px 2px 0px #aaa, 0px 3px 0px #777, 0px 4px 5px rgba(0,0,0,0.8)
+    }
+
+    #ruleta::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        background: repeating-conic-gradient( transparent 0deg 17.9deg, rgba(0,0,0,0.4) 17.9deg 18deg );
+        pointer-events: none;
+    }
+
+#ruleta-container {
+    position: relative;
+    width: 520px;
+    height: 520px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.container {
+    width: 100%;
+    padding: 1rem;
+    width: 100%;
+    max-width: 900px;
+    font-size: clamp(1rem, 4vw, 2.5rem);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+
+    .menu {
+        display: flex;
+    }
+}
+
+@media (min-width: 480px) {
+}
+
+@media (min-width: 768px) {
+}
+
+@media (min-width: 1024px) {
+}
+
+@media (min-width: 1280px) {
+}
